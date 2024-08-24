@@ -8,7 +8,7 @@ $$p(\mathcal{D}|\vec{w}) = \prod_{i=1}^N p(t_i| x_i) $$
 
 The parametric value for the underlying Gaussian noise model for the target can be deduced from the observed data by maximizing the Likelihood function or minimizing the negative log-likelihood:
 
-$$ Min_{\vec{w},\beta} ~~\Bigg[ - \text{log} \bigg( p(\mathcal{D}|\vec{w}) \bigg) \Bigg] = {Min}_{\vec{w},\beta}  \Bigg[ \sum_{i=1}^N \bigg( y(x_i,\vec{w}) - t_i \bigg)^2 +\frac{1}{2} \text{log} \sigma \Bigg]$$
+$$ Min_{\vec{w},\beta} ~~\Bigg[ - \text{log} \bigg( p(\mathcal{D}|\vec{w}) \bigg) \Bigg] = {Min}_{\vec{w},\beta}  \Bigg[ \Bigg]$$
 
 
 ![Raw data](https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Linear_Models/Regression/Images/Raw_data.png)
