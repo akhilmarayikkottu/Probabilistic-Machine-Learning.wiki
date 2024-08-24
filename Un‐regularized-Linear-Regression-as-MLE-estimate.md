@@ -10,6 +10,7 @@ The parametric value for the underlying Gaussian noise model for the target can 
 
 $$ Min_{\vec{w},\beta} ~~\Bigg[ - \text{log} \bigg( p(\mathcal{D}|\vec{w}) \bigg) \Bigg] = {Min}_{\vec{w},\beta}  \Bigg[ \beta E_D - \text{log} \bigg(\frac{\beta}{2 \pi} \bigg) \Bigg]$$
 
-where $E_D = \sum (y(x_i,\vec{w}) - t_i)^2$ is 
+where $E_D = \sum (y(x_i,\vec{w}) - t_i)^2$ is the least-square error function. The optimal weight space $\vec{w}_{MLE}$ gives the OLS estimate for the given data.
+
 ![Raw data](https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Linear_Models/Regression/Images/Raw_data.png)
 ![Raw data](https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Linear_Models/Regression/Images/MLE_out.png)
