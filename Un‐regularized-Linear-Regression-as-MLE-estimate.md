@@ -6,6 +6,9 @@ Here $y(x_i, \vec{w})$ is the least square fit or prediction and $\beta$ is the 
 
 $$p(\mathcal{D}|\vec{w}) = \prod_{i=1}^N p(t_i| x_i) $$
 
+The parametric value for the underlying Gaussian noise model for the target can be deduced from the observed data by maximizing the Likelihood function or minimizing the negative log-likelihood:
+
+$$\text{Min}_{\vec{w},\beta} ~~ -\text{log} \Bigg( p(\mathcal{D}|\vec{w}) \Bigg) = \text{Min}_{\vec{w},\beta} \Bigg[ $$
 
 
 ![Raw data](https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Linear_Models/Regression/Images/Raw_data.png)
