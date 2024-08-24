@@ -4,7 +4,7 @@ $$ p(t_i| x_i) = \mathcal{N}(t_i| y (x_i,\vec{W}), \beta^{-1})$$
 
 Here $y(x_i, \vec{w})$ is the least square fit or prediction and $\beta$ is the precision of the Gaussian noise model for the target data. For N **iid** observed data points, the likelihood expression is given as:
 
-$$p(\mathcal{D}|\vec{w}) = \prod_{i=1} p(t_i| x_i) $$
+$$p(\mathcal{D}|\vec{w}) = \prod_{i=1}^N p(t_i| x_i) $$
 
 
 
