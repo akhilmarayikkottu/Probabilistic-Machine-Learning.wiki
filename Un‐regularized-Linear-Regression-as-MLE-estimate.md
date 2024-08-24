@@ -12,5 +12,7 @@ $$ Min_{\vec{w},\beta} ~~\Bigg[ - \text{log} \bigg( p(\mathcal{D}|\vec{w}) \bigg
 
 where $E_D = \sum (y(x_i,\vec{w}) - t_i)^2$ is the least-square error function. The optimal weight space $\vec{w}_{MLE}$ gives the OLS estimate for the given data.
 
+Assume a true data generator $t = 10 x +2$ as indicated by blue line in the figure below. A Gaussian noisy generator is used to sample 100 datapoints (Red Cross) for the true generator with a standard deviation $\sigma = 10.0$. 
+
 ![Raw data](https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Linear_Models/Regression/Images/Raw_data.png)
 ![Raw data](https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Linear_Models/Regression/Images/MLE_out.png)
