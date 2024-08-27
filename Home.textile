@@ -4,4 +4,8 @@ Here, you'll find my personal notes on probabilistic machine learning, largely i
 
 Pattern Recognition and Machine Learning (2006)
 Neural Networks for Pattern Recognition (1995)
+
+
+![]https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Images/Intro.png
+
 If you’ve landed on this page, I hope you find the content insightful and helpful!
