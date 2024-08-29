@@ -14,7 +14,7 @@ $$ w_{ML,order} = \beta A^{-1} \Phi^T \bar{t}$$
 
 When the error function is expanded quadratically in the vicinity of the MAP estimate in terms of the weight:
 
-$$ E(\bar{w})= E(\bar{w}_{ML})+ \frac{1}{2} (\bar{w}-\bar{w}_{ML})^T A  (\bar{w}-\bar{w}_{ML})  $$
+ $$ E(\bar{w})= E(\bar{w}_{ML})+ \frac{1}{2} (\bar{w}-\bar{w}_{ML})^T A  (\bar{w}-\bar{w}_{ML})  $$
 
 Evidence function can be approximated as weight marginalized likelihood function. After the quadratic expansion of the likelihood function around MAP, and integrating over weight parameter:
 
