@@ -20,10 +20,9 @@ The trained ${\it guide}$, can be used to see the variation in the weight space.
 
 ![](https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Probabilistic-Programming/Images/UncertaintyInParameters.png)
 
+## Ancestral sampling
+
 VOILA!!! We have a generative model. Ancestral sampling is the way to go. sampling generates distributions of the form $\tilde{t} = \mathcal{N}(\tilde{t}| \tilde{\mu}, \tilde{\sigma})$. where, $\tilde{\mu}$ and $\tilde{\sigma}$ are inturn random variables generated from parents.
-
-
-![](https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Probabilistic-Programming/Images/Ancestral_sampling.png)
 
 
 ![](https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Probabilistic-Programming/Images/GeneratedData.png)
