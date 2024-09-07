@@ -1,6 +1,6 @@
 ![](https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Probabilistic-Programming/Images/multiv_1_2.png)
 
-Suppose iid samples of data is generated from a multivarient Normal distribution $\mathcal{N}(Z|\mu, \Lambda)$with correlated latent variables $Z = [z_1,z_2]$. The number of samples $N_p$ is a user-variable. Our aim is to approximate this ${\it true}$ distribution with a factorized distribution $q(Z) =  q_1(z_1)q_2(z_2)$. Using mean-field theory or factorized approximation, estimate for each latent variable can be estimated:
+Suppose iid samples of data is generated from a multivarient Normal distribution $\mathcal{N}(Z|\mu, \lambda)$with correlated latent variables $Z = [z_1,z_2]$. The number of samples $N_p$ is a user-variable. Our aim is to approximate this ${\it true}$ distribution with a factorized distribution $q(Z) =  q_1(z_1)q_2(z_2)$. Using mean-field theory or factorized approximation, estimate for each latent variable can be estimated:
 
 $$ \text{ln} \bigg(q^*(z_1) \bigg) = \mathrm{E}_{z2} \Bigg[ \text{ln} \bigg( p(Z)\bigg) \Bigg]$$
 
