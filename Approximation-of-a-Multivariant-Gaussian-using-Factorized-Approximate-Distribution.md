@@ -9,9 +9,9 @@ $$ \text{ln} \bigg(q^*(z_2) \bigg) = \mathrm{E}_{z1} \Bigg[ \text{ln} \bigg( p(Z
 
 By expanding the integral (keeping only the factors corresponding to the latent variable being optimized) and completing squares, we get the following Gaussians as the approximate distirbutions:
 
-$$q^*(z_1) = \mathcal{N} (z_1| m_1, \\Lambda_{11}) $$
-$$q^*(z_2) = \mathcal{N} (z_2| m_2, \\Lambda_{22}) $$
+$$q^*(z_1) = \mathcal{N} (z_1| m_1, \\Lambda_{11})$$
+$$q^*(z_2) = \mathcal{N} (z_2| m_2, \\Lambda_{22})$$
 
-where, $m_1 =  \mu_1-\\Lambda_{11}^{-1} \\Lambda_{12} (\mathrm{E}[z_2] - \mu_2) $ and  $m_2 =  \mu_2-\\Lambda_{22}^{-1} \\Lambda_{21} (\mathrm{E}[z_1] - \mu_1) $. Since $\mathrm{E}[z_i] = \mu_i$, $m_i = \mathrm{E}[z_i]$ (Makes life easy !!!).
+where, $m_1 =  \mu_1-\\Lambda_{11}^{-1} \\Lambda_{12} (\mathrm{E}[z_2] - \mu_2) $ and  $m_2 =  \mu_2-\\Lambda_{22}^{-1} \\Lambda_{21} (\mathrm{E}[z_1] - \mu_1)$ . Since $\mathrm{E}[z_i] = \mu_i$, $m_i = \mathrm{E}[z_i]$ (Makes life easy !!!).
 
 ![](https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Probabilistic-Programming/Images/multiv_2_2.png)
