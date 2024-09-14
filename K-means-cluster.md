@@ -6,7 +6,9 @@ $$ J = \sum_{i=1}^N \sum_{k=1}^K r_{nk} | x_i - \mu_k |$$
 Since the cluster mean $\mu_k$ and the assignment $r_{nk}$ has to be simultaneously optimized, we optimize these parameters separately.
 In step 1 or Expectation $\textbf{E}$ step, based on an initial guess for $\mu_k$, points are assigned to $\mu_k$s that minimize the distance.
 
-$$ r_{nk} = 1$$ for $|x_n - \mu_k|$ is minimum.
+$$ r_{nk} = 1$$ 
+
+for $|x_n - \mu_k|$ is minimum.
 
 
 ![](https://github.com/akhilmarayikkottu/Probabilistic-Machine-Learning/blob/main/Mixture_Models/Images/InitialDataSet.png)
